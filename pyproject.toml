@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openui-dearpygui"
+version = "0.1.0"
+description = "OpenUI Lang 1.0 renderer for Dear PyGui - native Python desktop generative UI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["dearpygui>=1.11"]
+
+[project.optional-dependencies]
+# parser + core renderer are pure stdlib; dearpygui only renders
+headless = []
+
+[tool.setuptools.packages.find]
+include = ["openui_dearpygui*"]
